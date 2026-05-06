@@ -1,0 +1,4 @@
+numpy
+screeninfo
+opencv-python
+Pillow

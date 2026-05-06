@@ -1,0 +1,3 @@
+# Copy this file to arguments.txt to use it
+
+--directory=xxx
